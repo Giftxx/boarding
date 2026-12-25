@@ -1,0 +1,93 @@
+{
+ "aoi": {
+  "file": "aoi.jpg",
+  "title": "File:Electronica, Bangalore International Exhibition Centre (2025) 35.jpg",
+  "author": "Gpkp",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3AElectronica%2C_Bangalore_International_Exhibition_Centre_%282025%29_35.jpg"
+ },
+ "axi": {
+  "file": "axi.jpg",
+  "title": "File:BGA joint xray.jpg",
+  "author": "DJG",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File%3ABGA_joint_xray.jpg"
+ },
+ "bga": {
+  "file": "bga.jpg",
+  "title": "File:Kl Intel Pentium MMX embedded BGA Bottom.jpg",
+  "author": "Konstantin Lanzet",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3AKl_Intel_Pentium_MMX_embedded_BGA_Bottom.jpg"
+ },
+ "qfn": {
+  "file": "qfn.jpg",
+  "title": "File:28 pin MLP integrated circuit.jpg",
+  "author": "Mike1024",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File%3A28_pin_MLP_integrated_circuit.jpg"
+ },
+ "smt": {
+  "file": "smt.jpg",
+  "title": "File:Juki KE-2080L by Megger.jpg",
+  "author": "Megger Ltd.",
+  "license": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3AJuki_KE-2080L_by_Megger.jpg"
+ },
+ "reflow": {
+  "file": "reflow.jpg",
+  "title": "File:Reflow oven.jpg",
+  "author": "Nelatan",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3AReflow_oven.jpg"
+ },
+ "ess": {
+  "file": "ess.jpg",
+  "title": "File:Climatic test chamber.jpg",
+  "author": "Cjp24",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3AClimatic_test_chamber.jpg"
+ },
+ "psu": {
+  "file": "psu.jpg",
+  "title": "File:Delta Electronics special PSU DPS-185BB A Rev01.jpg",
+  "author": "Hans Haase",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ADelta_Electronics_special_PSU_DPS-185BB_A_Rev01.jpg"
+ },
+ "bmc": {
+  "file": "bmc.jpg",
+  "title": "File:Pack top - ASPEED AST2400 - John McMaster.jpg",
+  "author": "John McMaster",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3APack_top_-_ASPEED_AST2400_-_John_McMaster.jpg"
+ },
+ "dac": {
+  "file": "dac.jpg",
+  "title": "File:Twinax-CAB-10GSFP-P8M.jpg",
+  "author": "Labsy",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ATwinax-CAB-10GSFP-P8M.jpg"
+ },
+ "hot-swap": {
+  "file": "hot-swap.jpg",
+  "title": "File:DL360 Front Left.jpg",
+  "author": "Melee",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ADL360_Front_Left.jpg"
+ },
+ "test-point": {
+  "file": "test-point.jpg",
+  "title": "File:HDDDetail (Art).jpg",
+  "author": "mnsc",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File%3AHDDDetail_%28Art%29.jpg"
+ },
+ "jtag": {
+  "file": "jtag.jpg",
+  "title": "File:Segger J-Link EDU.jpg",
+  "author": "SEGGER Microcontroller GmbH & Co",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File%3ASegger_J-Link_EDU.jpg"
+ }
+}

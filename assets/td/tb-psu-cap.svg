@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, 'Noto Sans Thai', sans-serif">
+  <title>ภาพวาดแหล่งจ่ายไฟที่ถอดปลั๊กแล้ว แต่ตัวเก็บประจุตัวใหญ่ข้างในยังเก็บแรงดันไว้</title>
+  <rect width="640" height="360" fill="#f7f5f0"/>
+  <rect x="12" y="10" width="136" height="40" rx="20" fill="#16181b"/>
+  <text x="80" y="39" text-anchor="middle" font-size="24" fill="#fff">ภาพวาด</text>
+  <path d="M30 250 C70 250 80 210 120 210" stroke="#16181b" stroke-width="6" fill="none"/>
+  <rect x="120" y="198" width="34" height="24" rx="4" fill="#16181b"/><path d="M154 204 h14 M154 216 h14" stroke="#9aa3ad" stroke-width="4"/>
+  <text x="110" y="290" text-anchor="middle" font-size="24" fill="#16181b">ถอดปลั๊กแล้ว</text>
+  <rect x="220" y="80" width="390" height="230" rx="10" fill="#e6e8eb" stroke="#4a4f57" stroke-width="3"/>
+  <text x="415" y="116" text-anchor="middle" font-size="26" fill="#4a4f57">แหล่งจ่ายไฟ เปิดฝา</text>
+  <rect x="240" y="136" width="120" height="150" rx="6" fill="#2f6b4f"/>
+  <rect x="390" y="140" width="70" height="120" rx="12" fill="#2b4f8a" stroke="#16181b" stroke-width="2"/><path d="M390 160 H460" stroke="#9fb8de" stroke-width="3"/>
+  <text x="425" y="212" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">C</text>
+  <path d="M535 150 l40 70 h-80 z" fill="#ffd34d" stroke="#16181b" stroke-width="2"/>
+  <text x="535" y="208" text-anchor="middle" font-size="28" font-weight="700" fill="#16181b">!</text>
+  <text x="535" y="256" text-anchor="middle" font-size="26" font-weight="700" fill="#a5281f">ไฟค้าง?</text>
+  <text x="425" y="300" text-anchor="middle" font-size="24" fill="#4a4f57">ตัวเก็บประจุ</text>
+</svg>

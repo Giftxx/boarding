@@ -1,0 +1,135 @@
+window.DAYS = window.DAYS || [];
+window.DAYS.push(
+  { day: 39, title: "แชตกับเพื่อนร่วมงานทุกวัน", items: [
+    { th: "ว่างแป๊บนึงมั้ย ขอถามอะไรหน่อย", en: "Got a sec? I have a question.", alts: ["Have you got a sec?"], chunk: "got a sec", mean: "ว่างแป๊บนึงมั้ย", note: "ทักใน Slack ก่อนถาม สั้นและสุภาพพอ" },
+    { th: "ขอโทษที่รบกวนนะ ช่วยดูอันนี้ให้หน่อย", en: "Sorry to bother you, can you check this?", alts: ["Sorry to bother you, could you check this?"], chunk: "sorry to bother you", mean: "ขอโทษที่รบกวน", note: "เปิดประโยคเวลาขอให้คนที่ยุ่งอยู่ช่วย" },
+    { th: "(เพื่อนขอให้ส่งไฟล์) ได้ เดี๋ยวจัดให้", en: "Will do!", alts: ["Sure, will do."], chunk: "will do", mean: "ได้ เดี๋ยวทำให้", note: "ตอบรับสั้นๆ ในแชต ไม่ต้องพูด I will do it" },
+    { th: "เพิ่งเห็นข้อความ ขอโทษที", en: "Sorry, just saw this.", alts: ["Just saw this, sorry!"], chunk: "just saw this", mean: "เพิ่งเห็นข้อความ", note: "ใช้ตอบแชตที่ค้างไว้นาน" },
+    { th: "มีอะไรทักมาได้เลยนะ", en: "Just ping me if you need anything.", alts: ["Ping me if you need anything."], chunk: "ping me", mean: "ทักมา ส่งข้อความมา", note: "ping = ทักในแชต ภาษาคนทำงานสาย tech" },
+    { th: "ขอเช็กอีกรอบก่อนนะ", en: "Let me double-check.", alts: ["Let me double-check that."], chunk: "double-check", mean: "เช็กซ้ำอีกรอบ", note: "ใช้ก่อนยืนยันอะไรที่ไม่ชัวร์ 100%" },
+    { th: "เลิกงานแล้ว ไปก่อนนะทุกคน", en: "I'm heading out, see you tomorrow!", alts: ["Heading out, see you tomorrow!"], chunk: "heading out", mean: "กำลังจะออกไป กลับก่อนนะ", note: "บอกลาในแชตทีมตอนเลิกงาน" },
+    { th: "กลับมาออนไลน์แล้ว มีอะไรให้ช่วยมั้ย", en: "I'm back online. Need anything?", alts: ["Back online, need anything?"], chunk: "back online", mean: "กลับมาออนไลน์แล้ว", note: "ใช้ตอนหายไปประชุมหรือไปกินข้าวมา" },
+    { th: "(ส่งข้อความผิดห้อง) ส่งผิดแชต ไม่ต้องสนใจนะ", en: "Wrong chat, please ignore!", alts: ["Sorry, wrong chat. Please ignore."], chunk: "please ignore", mean: "ไม่ต้องสนใจข้อความนี้", note: "พิมพ์ตามหลังข้อความที่ส่งผิด" },
+    { th: "ติดประชุมอยู่ เดี๋ยวตอบนะ", en: "I'm in a meeting, I'll reply soon.", alts: ["In a meeting, will reply soon."], chunk: "in a meeting", mean: "ติดประชุมอยู่", note: "ตอบสั้นๆ ให้คนรู้ว่าเห็นแล้วแต่ยังว่างไม่ได้" }
+  ]},
+  { day: 40, title: "Daily standup", items: [
+    { th: "เมื่อวานทำสคริปต์เทสของสวิตช์รุ่นใหม่", en: "Yesterday I worked on the new switch test script.", alts: ["I worked on the new switch test script yesterday."], chunk: "worked on", mean: "ได้ทำงานชิ้นนี้", note: "ประโยคแรกของ standup เล่าเมื่อวาน" },
+    { th: "วันนี้ตั้งใจจะทำ test plan ให้เสร็จ", en: "Today I'm planning to finish the test plan.", alts: ["I'm planning to finish the test plan today."], chunk: "planning to", mean: "ตั้งใจจะทำ", note: "ประโยคที่สองของ standup เล่าแผนวันนี้" },
+    { th: "ไม่มีอะไรติดขัด", en: "No blockers for me.", alts: ["No blockers today."], chunk: "no blockers", mean: "ไม่มีอะไรติด", note: "ปิดท้าย standup ถ้างานไหลดี" },
+    { th: "ติดอยู่ที่ fixture ยังไม่มาส่ง", en: "I'm blocked on the fixture, it hasn't arrived.", alts: ["Still blocked on the fixture."], chunk: "blocked on", mean: "ไปต่อไม่ได้เพราะรอ...", note: "บอกว่างานเราหยุดเพราะรอของหรือรอคนอื่น" },
+    { th: "รอ spec จากฝั่งลูกค้าอยู่", en: "I'm waiting on the spec from the customer.", alts: ["Still waiting on the spec from the customer."], chunk: "waiting on", mean: "รอของจากคนอื่นอยู่", note: "waiting on = รอให้คนอื่นส่งของ ใช้บ่อยกว่า waiting for ในงาน" },
+    { th: "น่าจะเสร็จภายในพรุ่งนี้", en: "It should be done by tomorrow.", alts: ["It should be done by tomorrow afternoon."], chunk: "should be done by", mean: "น่าจะเสร็จภายใน", note: "should บอกว่าคาดไว้ ไม่ได้สัญญา 100%" },
+    { th: "บ่ายนี้จะคุยอัปเดตกับทีมไลน์", en: "I'll sync with the line team this afternoon.", alts: ["I'm going to sync with the line team this afternoon."], chunk: "sync with", mean: "คุยอัปเดตให้ตรงกัน", note: "sync = คุยสั้นๆ ให้รู้ตรงกัน ใช้บ่อยมากในงาน" },
+    { th: "พรุ่งนี้จะทำต่อจากที่ค้างไว้", en: "Tomorrow I'll pick up where I left off.", alts: ["I'll pick up where I left off tomorrow."], chunk: "where I left off", mean: "ตรงที่ทำค้างไว้", note: "pick up where I left off = ทำต่อจากเดิม" },
+    { th: "อันนั้นยังไม่ได้ทำถึงเลย", en: "I haven't gotten to that yet.", alts: ["Haven't gotten to it yet."], chunk: "gotten to", mean: "ยังไม่ได้ทำถึง", note: "บอกว่ายังไม่เริ่มแบบไม่ฟังดูขี้เกียจ" },
+    { th: "ของเรามีแค่นี้", en: "That's it from me.", alts: [], chunk: "that's it from me", mean: "ของเรามีแค่นี้", note: "ปิดท้ายตาของเราใน standup แล้วส่งต่อคนถัดไป" }
+  ]},
+  { day: 41, title: "สถานีเทส fixture เครื่องมือ", items: [
+    { th: "ช่วยเช็กว่าบอร์ดเสียบเข้าที่แน่นมั้ย", en: "Can you check the board is seated properly?", alts: ["Is the board seated properly?"], chunk: "seated properly", mean: "เสียบเข้าที่แน่นดี", note: "ใช้กับบอร์ด การ์ด โมดูลที่เสียบในช่อง" },
+    { th: "สถานี 3 รวนอีกแล้ว", en: "Station 3 is acting up again.", alts: ["Station 3 is acting up again today."], chunk: "acting up", mean: "ทำงานผิดปกติ รวน", note: "ใช้กับเครื่องหรือระบบที่เดี๋ยวดีเดี๋ยวเสีย" },
+    { th: "เครื่องวัดตัวนี้ต้องคาลิเบรตก่อน", en: "This meter needs to be calibrated.", alts: ["The meter needs to be calibrated first."], chunk: "needs to be calibrated", mean: "ต้องคาลิเบรต", note: "เครื่องมือวัดหมดอายุคาลิเบรต ห้ามใช้วัดของจริง" },
+    { th: "สายหลวม ช่วยเสียบใหม่ให้หน่อย", en: "The cable's loose, can you plug it back in?", alts: ["The cable is loose, can you plug it back in?"], chunk: "plug it back in", mean: "เสียบกลับเข้าไป", note: "ปัญหาบนสถานีเทสจำนวนมากมาจากสายหลวม" },
+    { th: "ตอนนี้ใช้เวลาเทสเครื่องละเท่าไหร่", en: "What's the test time per unit?", alts: ["What's the test time per unit now?"], chunk: "per unit", mean: "ต่อเครื่อง ต่อชิ้น", note: "unit = ตัวสินค้าที่กำลังเทส (UUT)" },
+    { th: "ต้องลดเวลาเทสลงอีก", en: "We need to cut down the test time.", alts: ["We need to cut down test time."], chunk: "cut down", mean: "ลดลง", note: "test time สั้นลง = ไลน์ผลิตได้มากขึ้น" },
+    { th: "ตัวนี้ผ่านทุกเทสแล้ว", en: "This one passed all the tests.", alts: ["It passed all the tests."], chunk: "passed all the tests", mean: "ผ่านทุกเทส", note: "ใช้ passed ไม่ใช่ was pass" },
+    { th: "ตัวนี้ไม่ผ่านตอนเทสพอร์ต", en: "This unit failed at the port test.", alts: ["It failed at the port test."], chunk: "failed at", mean: "ไม่ผ่านที่ขั้น...", note: "บอกขั้นที่ตกเสมอ คนฟังจะไล่ปัญหาได้เร็ว" },
+    { th: "ต้องลงเฟิร์มแวร์ก่อนเทส", en: "We need to flash the firmware first.", alts: ["We have to flash the firmware first."], chunk: "flash the firmware", mean: "ลงเฟิร์มแวร์", note: "flash = เขียนโปรแกรมลงชิปบนบอร์ด" },
+    { th: "ข้ามเทสนี้ไปก่อนได้มั้ย ชั่วคราว", en: "Can we skip this test for now?", alts: ["Let's skip this test for now."], chunk: "for now", mean: "ไปก่อน ชั่วคราว", note: "บอกว่าไม่ถาวร เดี๋ยวกลับมาทำ" }
+  ]},
+  { day: 42, title: "ติดปัญหา debug ขอให้ช่วย", items: [
+    { th: "ติดสคริปต์ Python อยู่ ใครพอรู้บ้าง", en: "I'm stuck on this Python script. Does anyone know?", alts: ["Stuck on this Python script, any ideas?"], chunk: "stuck on", mean: "ติดอยู่ที่...", note: "stuck on + งาน ต่างจาก stuck in traffic" },
+    { th: "เจอปัญหาตอนรันบนสถานีใหม่", en: "I ran into an issue on the new station.", alts: ["Ran into an issue on the new station."], chunk: "ran into an issue", mean: "เจอปัญหา", note: "ran into = เจอโดยไม่ได้ตั้งใจ ฟังเป็นธรรมชาติกว่า have a problem" },
+    { th: "พอรู้มั้ยว่าทำไมตัวนี้ fail ตลอด", en: "Any idea why this unit keeps failing?", alts: ["Do you have any idea why this unit keeps failing?"], chunk: "any idea why", mean: "พอรู้มั้ยว่าทำไม", note: "เปิดคำถามสั้นๆ ในแชตทีม" },
+    { th: "ที่สถานี 2 รันได้ปกตินะ", en: "It works fine on station 2.", alts: ["It works fine on the other station."], chunk: "works fine on", mean: "ที่...ใช้ได้ปกติ", note: "เทียบสองสถานี ช่วยแยกว่าเสียที่เครื่องเทสหรือที่ตัวสินค้า" },
+    { th: "เสียเป็นพักๆ ไม่ได้เป็นตลอด", en: "It's an intermittent issue.", alts: ["Looks like an intermittent issue."], chunk: "intermittent issue", mean: "ปัญหาที่เกิดเป็นพักๆ", note: "หายากที่สุดในงาน debug ต้องเก็บ log ทุกครั้งที่เกิด" },
+    { th: "ขึ้น error ตอนเปิด serial port", en: "I'm getting an error when I open the serial port.", alts: ["Getting an error on the serial port."], chunk: "getting an error", mean: "ขึ้น error", note: "ใช้ getting ไม่ใช่ I have error" },
+    { th: "ช่วยบอกหน่อยว่าควรเริ่มดูตรงไหน", en: "Can you point me in the right direction?", alts: ["Could you point me in the right direction?"], chunk: "the right direction", mean: "ชี้ทางให้หน่อย", note: "ขอคำใบ้ ไม่ได้ขอให้คนอื่นทำให้" },
+    { th: "ช่วยดูหน่อยว่า setup เราถูกมั้ย", en: "Can I get a quick sanity check on my setup?", alts: ["Could I get a quick sanity check?"], chunk: "sanity check", mean: "ช่วยดูว่าไม่ได้คิดพลาด", note: "ใช้ก่อนรันเทสยาวๆ หรือก่อนส่งงาน" },
+    { th: "ลองมาทุกทางแล้ว ก็ยังไม่ได้", en: "I've tried everything and it still doesn't work.", alts: ["I tried everything and it still doesn't work."], chunk: "tried everything", mean: "ลองทุกทางแล้ว", note: "บอกพร้อมเล่าว่าลองอะไรไป คนจะช่วยง่ายขึ้น" },
+    { th: "ได้แล้ว สาย LAN หลุดนี่เอง", en: "Got it working, the LAN cable was unplugged.", alts: ["Got it working! The LAN cable was unplugged."], chunk: "got it working", mean: "ทำให้ใช้ได้แล้ว", note: "อัปเดตในเธรดเดิมเมื่อแก้ได้ คนอื่นจะได้ไม่ต้องช่วยต่อ" }
+  ]},
+  { day: 43, title: "นัดคอล ประชุมออนไลน์", items: [
+    { th: "ขอคุยทางคอลแป๊บได้มั้ย", en: "Can we hop on a call?", alts: ["Want to hop on a call?"], chunk: "hop on a call", mean: "คุยทางคอลแป๊บนึง", note: "hop on = เข้าแบบไม่เป็นทางการ" },
+    { th: "เดี๋ยวส่งนัดไปให้นะ", en: "I'll send you an invite.", alts: ["Let me send you an invite."], chunk: "send you an invite", mean: "ส่งนัดในปฏิทินให้", note: "invite = นัดใน Google Calendar หรือ Outlook" },
+    { th: "บ่ายสามสะดวกมั้ย", en: "Does 3pm work for you?", alts: ["Does 3 work for you?"], chunk: "work for you", mean: "สะดวกมั้ย", note: "ถามเวลาแบบนี้ ไม่ต้องพูด Are you convenient" },
+    { th: "ขอเข้าช้านิดนึง ไม่กี่นาที", en: "I'm running a few minutes behind.", alts: ["Running a few minutes behind, sorry!"], chunk: "a few minutes behind", mean: "ช้าไปไม่กี่นาที", note: "พิมพ์บอกก่อนเวลาประชุมเริ่ม" },
+    { th: "ขอออกจากคอลก่อนนะ มีประชุมต่อ", en: "I have to drop off for another meeting.", alts: ["I need to drop off for another meeting."], chunk: "drop off", mean: "ออกจากคอลก่อน", note: "ใช้ตอนต้องออกกลางคอล" },
+    { th: "ประชุมเลยเวลาแล้วนะ", en: "Looks like we're running over.", alts: ["Sorry, we're running over."], chunk: "running over", mean: "เกินเวลา", note: "เตือนแบบสุภาพว่าหมดเวลาแล้ว" },
+    { th: "ขอสรุปสั้นๆ ก่อนจบนะ", en: "Let me do a quick recap.", alts: ["Here's a quick recap."], chunk: "a quick recap", mean: "สรุปสั้นๆ", note: "ใช้ปิดประชุม ทวนว่าใครทำอะไรต่อ" },
+    { th: "บ่ายสองติดนัดชนกันสองที่", en: "I'm double-booked at 2.", alts: ["Sorry, I'm double-booked at 2."], chunk: "double-booked", mean: "นัดชนกัน", note: "บอกเหตุผลเวลาขอเลื่อนประชุม" },
+    { th: "เห็นจอที่แชร์อยู่มั้ย", en: "Can you see my screen?", alts: ["Can everyone see my screen?"], chunk: "see my screen", mean: "เห็นจอเรามั้ย", note: "ถามหลังกดแชร์จอทุกครั้ง" },
+    { th: "ขอปิดกล้องนะ เน็ตไม่ค่อยดี", en: "I'll turn off my camera, my internet's bad.", alts: ["Let me turn off my camera, bad internet."], chunk: "turn off my camera", mean: "ปิดกล้อง", note: "บอกก่อนปิด คนอื่นจะได้ไม่คิดว่าหายไป" }
+  ]},
+  { day: 44, title: "คุยเล่นกับเพื่อนร่วมงาน", items: [
+    { th: "เสาร์อาทิตย์เป็นไงบ้าง", en: "How was your weekend?", alts: ["How was your weekend? Do anything fun?"], chunk: "how was your weekend", mean: "เสาร์อาทิตย์เป็นไง", note: "คำถามเปิดวันจันทร์ที่ได้ยินบ่อยที่สุด" },
+    { th: "ไม่ได้ทำอะไร พักอยู่บ้านเฉยๆ", en: "Not much, I just took it easy.", alts: ["I just took it easy at home."], chunk: "took it easy", mean: "พักสบายๆ", note: "ตอบแทน I did nothing ซึ่งฟังห้วน" },
+    { th: "สุดสัปดาห์นี้มีแพลนอะไรมั้ย", en: "Any plans for the weekend?", alts: ["Got any plans for the weekend?"], chunk: "any plans for", mean: "มีแพลนอะไรมั้ย", note: "ถามวันศุกร์ ชวนคุยต่อได้ง่าย" },
+    { th: "ไปกินข้าวเที่ยงด้วยกันมั้ย", en: "Want to join us for lunch?", alts: ["Do you want to join us for lunch?"], chunk: "join us for", mean: "มาด้วยกันมั้ย", note: "ชวนคนใหม่ในทีมแบบเป็นมิตร" },
+    { th: "จะลงไปซื้อกาแฟ เอาอะไรมั้ย", en: "I'm doing a coffee run, want anything?", alts: ["Coffee run, want anything?"], chunk: "coffee run", mean: "ออกไปซื้อกาแฟ (ซื้อเผื่อคนอื่น)", note: "ถามเผื่อคนอื่นด้วย เป็นวัฒนธรรมออฟฟิศ" },
+    { th: "จริงๆ แล้วมาจากที่ไหนเหรอ", en: "Where are you originally from?", alts: [], chunk: "originally from", mean: "บ้านเกิดอยู่ที่ไหน", note: "ถามคนต่างชาติแบบสุภาพ ดีกว่า Where are you from" },
+    { th: "ทำงานที่นี่มานานรึยัง", en: "How long have you been here?", alts: ["How long have you been working here?"], chunk: "how long have you been", mean: "อยู่มานานรึยัง", note: "ใช้ have been ไม่ใช่ How long you work here" },
+    { th: "ขอให้เป็นวันที่ดีนะ", en: "Have a good one!", alts: ["You too, have a good one!"], chunk: "have a good one", mean: "ขอให้วันนี้ดีนะ", note: "ลาแบบสบายๆ ใช้ได้ทุกเวลา" },
+    { th: "(เช้าวันศุกร์ ทักในแชตทีม) สุขสันต์วันศุกร์", en: "Happy Friday, everyone!", alts: ["Happy Friday!"], chunk: "happy Friday", mean: "สุขสันต์วันศุกร์", note: "คนพิมพ์ใน Slack เช้าวันศุกร์บ่อยมาก" },
+    { th: "สัปดาห์นี้ยาวนานจริงๆ", en: "It's been a long week.", alts: ["It's been such a long week."], chunk: "a long week", mean: "สัปดาห์ที่เหนื่อย", note: "บ่นเบาๆ คนฟังจะตอบ Tell me about it" }
+  ]},
+  { day: 45, title: "ปล่อยโปรแกรมเทสขึ้นไลน์", items: [
+    { th: "โปรแกรมเทสเวอร์ชันใหม่ขึ้นไลน์แล้ว", en: "The new test program is on the line now.", alts: ["The new test program is on the line."], chunk: "on the line", mean: "ใช้อยู่บนไลน์ผลิต", note: "the line = ไลน์ผลิต" },
+    { th: "สถานีใหม่พร้อมให้ลองแล้ว", en: "The new station is ready for testing.", alts: ["It's ready for testing."], chunk: "ready for testing", mean: "พร้อมให้เทส", note: "แจ้งทีมว่าส่งต่อได้" },
+    { th: "เพิ่งอัปตัวแก้ขึ้นสถานีไป", en: "I just pushed a fix to the station.", alts: ["Just pushed a fix."], chunk: "pushed a fix", mean: "ส่งตัวแก้ขึ้นไปแล้ว", note: "ตอบในเธรดปัญหาให้คนรู้ว่าแก้แล้ว" },
+    { th: "เวอร์ชันนี้ใช้ผลิตจริงแล้ว", en: "This version is in production now.", alts: ["It's in production now."], chunk: "in production", mean: "ใช้ในการผลิตจริง", note: "ก่อนหน้านี้คือช่วงทดลอง (pilot/NPI)" },
+    { th: "น่าจะใช้ได้แล้ว ลองรันอีกทีนะ", en: "It should be good now, can you run it again?", alts: ["It should be good now, try again."], chunk: "should be good now", mean: "น่าจะได้แล้ว", note: "ใช้ should เผื่อไว้ เผื่อยังไม่หาย" },
+    { th: "ทยอยขึ้นทีละสถานี", en: "We're rolling it out one station at a time.", alts: ["We're rolling it out station by station."], chunk: "rolling it out", mean: "ทยอยปล่อย", note: "roll out = ค่อยๆ เปลี่ยนให้ทั่ว ลดความเสี่ยง" },
+    { th: "รู้แล้วว่ามีปัญหา กำลังแก้อยู่", en: "We're aware of the issue and working on it.", alts: ["We're aware of the issue."], chunk: "aware of the issue", mean: "รับรู้ปัญหาแล้ว", note: "ประโยคมาตรฐานตอนระบบมีปัญหา ทำให้คนใจเย็นลง" },
+    { th: "ตัวแก้จะใช้กับ build รอบหน้า", en: "The fix will be in the next build.", alts: ["It'll be in the next build."], chunk: "the next build", mean: "รอบผลิตถัดไป", note: "build = รอบผลิตชุดหนึ่ง เช่น build แรกของสินค้าใหม่" },
+    { th: "fixture มาแล้ว ไปต่อได้เลย", en: "The fixture is here, you're unblocked.", alts: ["Fixture's here, you're unblocked."], chunk: "you're unblocked", mean: "ไปต่อได้แล้ว ไม่ติดแล้ว", note: "บอกเพื่อนที่รอเราอยู่ ใช้คู่กับ blocked on" },
+    { th: "ลูกค้าต้องอนุมัติก่อนนะ", en: "The customer needs to sign off on it.", alts: ["The customer has to sign off on it first."], chunk: "sign off on", mean: "อนุมัติ เซ็นรับรอง", note: "เปลี่ยน test limit หรือโปรแกรม ต้องให้ลูกค้า sign off" }
+  ]},
+  { day: 46, title: "ตอบรับสั้นๆ ในแชต", items: [
+    { th: "(หัวหน้าบอกให้แก้) รับทราบ ขอบคุณ", en: "Got it, thanks!", alts: ["Okay, got it."], chunk: "got it", mean: "รับทราบ เข้าใจแล้ว", note: "ตอบรับในแชต ใช้แทน Noted ได้" },
+    { th: "ขอบคุณที่บอกล่วงหน้านะ", en: "Thanks for the heads-up!", alts: ["Thanks for the heads-up."], chunk: "thanks for the heads-up", mean: "ขอบคุณที่บอกก่อน", note: "ตอบคนที่เตือนหรือแจ้งเรื่องล่วงหน้า" },
+    { th: "ได้เลย ไม่มีปัญหา", en: "Sure thing!", alts: ["Sure thing, no problem."], chunk: "sure thing", mean: "ได้เลย", note: "ตอบรับแบบเป็นมิตร ใช้กับทุกระดับ" },
+    { th: "(เพื่อนเสนอเวลา) เวลานั้นโอเคนะ", en: "That works for me.", alts: ["Yeah, that works for me."], chunk: "that works for me", mean: "โอเคสำหรับเรา", note: "ตอบรับเวลาหรือแผนที่คนอื่นเสนอ" },
+    { th: "เรียบร้อย ตั้งค่าให้แล้ว", en: "You're all set.", alts: ["You're all set now."], chunk: "all set", mean: "เรียบร้อยพร้อมแล้ว", note: "บอกหลังช่วยเปิดสิทธิ์หรือตั้งค่าให้" },
+    { th: "ไปต่อได้เลย", en: "You're good to go.", alts: ["We're good to go."], chunk: "good to go", mean: "พร้อม ไปต่อได้", note: "ไฟเขียวให้คนอื่นเริ่มทำ" },
+    { th: "ได้สิ แน่นอน", en: "Yeah, for sure.", alts: ["For sure!"], chunk: "for sure", mean: "แน่นอน ได้เลย", note: "ตอบรับแบบสบายๆ กับเพื่อนร่วมงาน" },
+    { th: "เรื่องนี้ไม่ใช่งานที่เราดูแล ลองถามทีม infra", en: "That's not my area, try the infra team.", alts: ["Not my area, try the infra team."], chunk: "not my area", mean: "ไม่ใช่เรื่องที่เราดูแล", note: "ปฏิเสธสุภาพพร้อมชี้คนที่ถูก" },
+    { th: "อ๋อ เข้าใจละ ขอบคุณที่อธิบายนะ", en: "Ah, thanks for explaining!", alts: ["Thanks for explaining, that helps."], chunk: "thanks for explaining", mean: "ขอบคุณที่อธิบาย", note: "ปิดเธรดคำถามให้คนตอบรู้ว่าช่วยได้" },
+    { th: "โอเค เดี๋ยวเราดูต่อเอง", en: "Okay, I'll take it from here.", alts: ["Thanks, I'll take it from here."], chunk: "take it from here", mean: "รับช่วงต่อเอง", note: "บอกว่าไม่ต้องช่วยแล้ว เราทำต่อเองได้" }
+  ]},
+  { day: 47, title: "yield และของเสียบนไลน์", items: [
+    { th: "วันนี้ yield ตกลงไปเยอะ", en: "Yield dropped a lot today.", alts: ["The yield dropped a lot today."], chunk: "dropped a lot", mean: "ตกลงไปเยอะ", note: "รายงานตัวเลขตก ใช้ dropped ไม่ใช่ decreased ก็ได้ ฟังเป็นกันเองกว่า" },
+    { th: "ผ่านตั้งแต่รอบแรกอยู่ที่ 95 เปอร์เซ็นต์", en: "First pass yield is at 95 percent.", alts: ["Our first pass yield is at 95 percent."], chunk: "first pass yield", mean: "สัดส่วนที่ผ่านตั้งแต่เทสรอบแรก", note: "FPY ตัวเลขที่ทุกคนบนไลน์ดู" },
+    { th: "ส่วนใหญ่ตกที่เทสพอร์ต", en: "Most failures are at the port test.", alts: ["Most failures happen at the port test."], chunk: "most failures", mean: "ของเสียส่วนใหญ่", note: "เริ่มรายงานจากจุดที่เสียมากที่สุด" },
+    { th: "เทสซ้ำแล้วผ่าน", en: "It passed on retest.", alts: ["The unit passed on retest."], chunk: "passed on retest", mean: "เทสซ้ำแล้วผ่าน", note: "ผ่านตอนเทสซ้ำบ่อยๆ = สงสัยตัวเทสเองมีปัญหา" },
+    { th: "ส่งไปตรวจแล้วหาจุดเสียไม่เจอ", en: "It came back as no fault found.", alts: ["It's no fault found."], chunk: "no fault found", mean: "ตรวจแล้วไม่เจอจุดเสีย", note: "NFF เยอะ = เทสอาจเข้มเกินหรือไม่เสถียร" },
+    { th: "ขอ log ของตัวที่ fail หน่อย", en: "Can you send me the logs for the failed units?", alts: ["Could you send me the logs?"], chunk: "send me the logs", mean: "ส่ง log มาให้หน่อย", note: "ขอ log ก่อนเดา ช่วยประหยัดเวลา debug" },
+    { th: "ดูแนวโน้มทั้งสัปดาห์ก่อน", en: "Let's look at the trend over the week.", alts: ["Let's look at the trend this week."], chunk: "look at the trend", mean: "ดูแนวโน้ม", note: "ตัวเลขวันเดียวหลอกได้ ดูหลายวันก่อนสรุป" },
+    { th: "น่าจะเป็นที่ตัวเทส ไม่ใช่ที่บอร์ด", en: "It's probably the tester, not the board.", alts: ["It's probably the fixture, not the board."], chunk: "it's probably", mean: "น่าจะเป็น...", note: "ใช้ probably เมื่อยังไม่ได้พิสูจน์" },
+    { th: "เป็นแค่กับล็อตนี้ล็อตเดียว", en: "It only happens with this lot.", alts: ["It only happens with this batch."], chunk: "only happens with", mean: "เกิดแค่กับ...", note: "ถ้าเป็นแค่ล็อตเดียว มักเป็นที่ชิ้นส่วนหรือกระบวนการ" },
+    { th: "ต้องหาสาเหตุให้ได้ก่อนปล่อยของ", en: "We need to get to the bottom of this.", alts: ["Let's get to the bottom of this."], chunk: "get to the bottom of", mean: "หาสาเหตุให้ถึงที่สุด", note: "idiom ที่ใช้บ่อยมากตอน debug" }
+  ]},
+  { day: 48, title: "ประชุมกับลูกค้า สินค้าใหม่", items: [
+    { th: "มาไล่ดูความคืบหน้าของ build นี้กัน", en: "Let's go over the status of this build.", alts: ["Let's go over where we are on this build."], chunk: "go over", mean: "ไล่ดู ทบทวน", note: "เปิดประชุมอัปเดตกับลูกค้า" },
+    { th: "จะส่งรายงานให้ภายในวันศุกร์", en: "We'll send you the report by Friday.", alts: ["I'll send you the report by Friday."], chunk: "send you the report", mean: "ส่งรายงานให้", note: "ให้วันที่ชัดเสมอเวลาสัญญากับลูกค้า" },
+    { th: "ช่วยยืนยัน test limit ให้หน่อย", en: "Could you confirm the test limits?", alts: ["Could you confirm the limits for us?"], chunk: "could you confirm", mean: "ช่วยยืนยันหน่อย", note: "ขอให้ลูกค้ายืนยันเป็นลายลักษณ์อักษร กันเถียงทีหลัง" },
+    { th: "เรื่องนั้นขอไปเช็กแล้วแจ้งอีกที", en: "Let me follow up on that.", alts: ["I'll follow up on that."], chunk: "follow up on that", mean: "เดี๋ยวตามเรื่องนั้นต่อ", note: "ตอบตอนไม่รู้คำตอบ ดีกว่าเดาในห้องประชุม" },
+    { th: "ขอสรุปสิ่งที่ต้องทำต่อนะ", en: "Let me summarize the next steps.", alts: ["Here are the next steps."], chunk: "the next steps", mean: "สิ่งที่ต้องทำต่อ", note: "ปิดประชุมด้วยว่าใครทำอะไร เมื่อไหร่" },
+    { th: "ตอนนี้เทสยังครอบคลุมไม่ครบ", en: "We don't have full test coverage yet.", alts: ["We still don't have full test coverage."], chunk: "full test coverage", mean: "เทสครอบคลุมครบ", note: "coverage = เทสจับความเสียได้กี่ส่วนของบอร์ด" },
+    { th: "build แรกกำหนดไว้สัปดาห์หน้า", en: "The first build is scheduled for next week.", alts: ["The first build is scheduled for next Monday."], chunk: "scheduled for", mean: "กำหนดไว้วัน...", note: "ใช้ for กับวัน/สัปดาห์ ไม่ใช่ on next week" },
+    { th: "มีความเสี่ยงว่าจะเลื่อน", en: "There's a risk of delay.", alts: ["There's a risk of a delay."], chunk: "a risk of", mean: "มีความเสี่ยงว่า...", note: "แจ้งความเสี่ยงล่วงหน้า ลูกค้าชอบกว่ารู้ทีหลัง" },
+    { th: "สรุปเห็นตรงกันตามนี้นะ", en: "So we're aligned on this?", alts: ["Are we aligned on this?"], chunk: "aligned on", mean: "เห็นตรงกัน", note: "ภาษาประชุมกับลูกค้า ใช้ปิดประเด็นก่อนไปเรื่องต่อไป" },
+    { th: "ขอบคุณที่สละเวลาวันนี้นะ", en: "Thanks for your time today.", alts: ["Thanks for your time, everyone."], chunk: "thanks for your time", mean: "ขอบคุณที่สละเวลา", note: "ปิดประชุมกับลูกค้าหรือคนนอกทีม" }
+  ]},
+  { day: 49, title: "คุยกับไลน์ผลิต operator ช่าง", items: [
+    { th: "ช่วยแยกตัวที่ fail ไว้ต่างหาก", en: "Please set aside the failed units.", alts: ["Can you set aside the failed units?"], chunk: "set aside", mean: "แยกเก็บไว้ต่างหาก", note: "กันของเสียปนกับของดี" },
+    { th: "ต้องหยุดไลน์ก่อน", en: "We need to stop the line.", alts: ["We have to stop the line."], chunk: "stop the line", mean: "หยุดไลน์ผลิต", note: "เรื่องใหญ่ ต้องแจ้งหัวหน้าทันที" },
+    { th: "เดินเทสต่อได้แล้ว", en: "You can resume testing now.", alts: ["You can resume testing."], chunk: "resume testing", mean: "เทสต่อได้", note: "resume = กลับมาทำต่อหลังหยุด" },
+    { th: "เปลี่ยนกะกี่โมง", en: "What time is the shift change?", alts: ["When is the shift change?"], chunk: "shift change", mean: "เปลี่ยนกะ", note: "ช่วงเปลี่ยนกะต้องส่งต่องานให้ชัด" },
+    { th: "ฝากบอกกะดึกด้วยนะ", en: "Please pass this on to the night shift.", alts: ["Can you pass this on to the night shift?"], chunk: "pass this on", mean: "ส่งต่อเรื่องนี้", note: "ส่งต่อข้อมูลให้คนกะถัดไป" },
+    { th: "ทำตามขั้นตอนในเอกสาร WI นะ", en: "Please follow the work instruction.", alts: ["Just follow the work instruction."], chunk: "work instruction", mean: "เอกสารขั้นตอนการทำงาน (WI)", note: "operator ต้องทำตาม WI ทุกขั้น" },
+    { th: "ถ้าเจออีกโทรหาได้เลย", en: "If it happens again, call me.", alts: ["Call me if it happens again."], chunk: "if it happens again", mean: "ถ้าเกิดอีก", note: "ขอให้แจ้งทันที จะได้เห็นอาการตอนเกิดจริง" },
+    { th: "ช่วยถ่ายรูปหน้าจอ error ไว้ด้วย", en: "Can you take a photo of the error?", alts: ["Please take a photo of the error."], chunk: "take a photo of", mean: "ถ่ายรูป...ไว้", note: "รูปหน้าจอ error ช่วย debug ได้มาก" },
+    { th: "ใส่สายรัดข้อมือกันไฟฟ้าสถิตก่อนจับบอร์ดนะ", en: "Please wear your ESD strap before touching the board.", alts: ["Wear your ESD strap before touching the board."], chunk: "ESD strap", mean: "สายรัดข้อมือกันไฟฟ้าสถิต", note: "ESD = ไฟฟ้าสถิต ทำบอร์ดเสียได้โดยไม่เห็น" },
+    { th: "เดี๋ยวลงไปดูที่ไลน์เอง", en: "I'll come down to the line.", alts: ["I'll come down to the line now."], chunk: "come down to", mean: "ลงไปดูที่...", note: "ไปดูหน้างานเอง เร็วกว่าคุยผ่านแชต" }
+  ]}
+);

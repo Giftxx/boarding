@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" font-family="system-ui, 'Noto Sans Thai', sans-serif">
+  <title>ภาพวาดทางเดินสัญญาณ ชิปที่มี SerDes ส่ง 8 lane ไปช่องเสียบ OSFP lane ละ 100G รวม 800G แล้วโมดูลแสงแปลงเป็นแสงเข้าสายใยแก้ว</title>
+  <rect width="640" height="460" fill="#f7f5f0"/>
+  <rect x="12" y="10" width="136" height="40" rx="20" fill="#16181b"/>
+  <text x="80" y="39" text-anchor="middle" font-size="24" fill="#fff">ภาพวาด</text>
+  <rect x="20" y="110" width="150" height="230" rx="12" fill="#fff" stroke="#16181b" stroke-width="3"/>
+  <text x="95.0" y="217" text-anchor="middle" font-size="24" font-weight="700" fill="#16181b">ชิป</text>
+  <text x="95.0" y="249" text-anchor="middle" font-size="24" fill="#16181b">SerDes</text>
+  <rect x="300" y="110" width="110" height="230" rx="12" fill="#fff" stroke="#16181b" stroke-width="3"/>
+  <text x="355.0" y="233" text-anchor="middle" font-size="24" font-weight="700" fill="#16181b">OSFP</text>
+  <rect x="440" y="140" width="110" height="170" rx="12" fill="#fff" stroke="#16181b" stroke-width="3"/>
+  <text x="495.0" y="217" text-anchor="middle" font-size="24" font-weight="700" fill="#16181b">โมดูล</text>
+  <text x="495.0" y="249" text-anchor="middle" font-size="24" fill="#16181b">แสง</text>
+  <path d="M170 130 H300" stroke="#1f6feb" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 157 H300" stroke="#1f6feb" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 184 H300" stroke="#1f6feb" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 211 H300" stroke="#1f6feb" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 238 H300" stroke="#7a5af5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 265 H300" stroke="#7a5af5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 292 H300" stroke="#7a5af5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170 319 H300" stroke="#7a5af5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="235" y="100" text-anchor="middle" font-size="24" font-weight="700" fill="#16181b">8 lane</text>
+  <text x="235" y="380" text-anchor="middle" font-size="24" fill="#1f6feb">lane ละ 100G</text>
+  <path d="M550 225 C 575 195, 590 255, 615 225" stroke="#9a6408" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="590" y="190" text-anchor="middle" font-size="24" fill="#9a6408">แสง</text>
+  <text x="320" y="430" text-anchor="middle" font-size="28" font-weight="700" fill="#16181b">8 × 100G = 800G</text>
+</svg>

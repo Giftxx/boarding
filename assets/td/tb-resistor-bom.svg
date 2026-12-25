@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, 'Noto Sans Thai', sans-serif">
+  <title>ภาพวาด BOM บอก R27 10 kΩ ±1% และเส้นช่วงที่ยอมรับ 9.90 ถึง 10.10 kΩ เทียบกับค่าที่วัดได้ 9.93 kΩ และ 10.4 kΩ</title>
+  <rect width="640" height="360" fill="#f7f5f0"/>
+  <rect x="12" y="10" width="136" height="40" rx="20" fill="#16181b"/>
+  <text x="80" y="39" text-anchor="middle" font-size="24" fill="#fff">ภาพวาด</text>
+  <rect x="170" y="14" width="450" height="64" rx="14" fill="#fff" stroke="#c9c4b8" stroke-width="2"/>
+  <text x="395" y="58" text-anchor="middle" font-size="28" font-weight="700" fill="#16181b">BOM: R27  10 kΩ  ±1%</text>
+  <text x="250" y="142" text-anchor="middle" font-size="24" fill="#1a7f52">ช่วงที่ยอมรับ ±1%</text>
+  <path d="M30 220 H610" stroke="#4b5158" stroke-width="2"/>
+  <rect x="150" y="196" width="200" height="48" fill="#bfe3cc" opacity="0.85"/>
+  <text x="150" y="286" text-anchor="middle" font-size="24" font-family="ui-monospace, monospace" fill="#16181b">9.90</text>
+  <text x="350" y="286" text-anchor="middle" font-size="24" font-family="ui-monospace, monospace" fill="#16181b">10.10</text>
+  <text x="610" y="286" text-anchor="end" font-size="24" fill="#4b5158">kΩ</text>
+  <circle cx="215" cy="220" r="10" fill="#1f6feb"/>
+  <text x="215" y="182" text-anchor="middle" font-size="26" font-weight="700" fill="#1f6feb">A 9.93</text>
+  <circle cx="550" cy="220" r="10" fill="#c4363f"/>
+  <text x="550" y="182" text-anchor="middle" font-size="26" font-weight="700" fill="#c4363f">B 10.4</text>
+  <text x="320" y="336" text-anchor="middle" font-size="24" fill="#4b5158">ค่าที่วัดได้เป็นค่าจำลอง</text>
+</svg>

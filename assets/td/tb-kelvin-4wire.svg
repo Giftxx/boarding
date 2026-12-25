@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" font-family="system-ui, 'Noto Sans Thai', sans-serif">
+  <title>ภาพวาดเทียบการวัด 2 สายกับ 4 สาย บน R12 ค่าในภาพเป็นตัวอย่าง</title>
+  <rect width="640" height="560" fill="#f7f5f0"/>
+  <rect x="12" y="10" width="136" height="40" rx="20" fill="#16181b"/>
+  <text x="80" y="39" text-anchor="middle" font-size="24" fill="#fff">ภาพวาด</text>
+  <text x="628" y="39" text-anchor="end" font-size="24" fill="#4b5158">ค่าเป็นตัวอย่าง</text>
+  <!-- 2-wire -->
+  <text x="20" y="96" font-size="28" font-weight="700" fill="#16181b">2 สาย</text>
+  <rect x="20" y="112" width="110" height="120" rx="14" fill="#fff" stroke="#c9c4b8" stroke-width="2"/>
+  <text x="75" y="162" text-anchor="middle" font-size="24" font-weight="700" fill="#16181b">มิเตอร์</text>
+  <text x="75" y="204" text-anchor="middle" font-size="22" font-weight="700" font-family="ui-monospace, monospace" fill="#c4363f">170 mΩ</text>
+  <path d="M130 136 H500 V150 M500 194 V208 H130" fill="none" stroke="#1f6feb" stroke-width="4"/>
+  <rect x="220" y="122" width="150" height="28" rx="8" fill="#fbe7e8" stroke="#c4363f" stroke-width="2"/>
+  <text x="295" y="144" text-anchor="middle" font-size="24" fill="#c4363f">80 mΩ</text>
+  <rect x="220" y="194" width="150" height="28" rx="8" fill="#fbe7e8" stroke="#c4363f" stroke-width="2"/>
+  <text x="295" y="216" text-anchor="middle" font-size="24" fill="#c4363f">80 mΩ</text>
+  <rect x="482" y="150" width="36" height="44" rx="6" fill="#fff" stroke="#16181b" stroke-width="3"/>
+  <text x="532" y="170" font-size="24" font-weight="700" fill="#16181b">R12</text>
+  <text x="532" y="198" font-size="24" fill="#4b5158">10 mΩ</text>
+  <text x="20" y="266" font-size="24" fill="#4b5158">กระแสกับการวัดแรงดันใช้สายคู่เดียวกัน</text>
+  <path d="M20 290 H620" stroke="#c9c4b8" stroke-width="2"/>
+  <!-- 4-wire -->
+  <text x="20" y="334" font-size="28" font-weight="700" fill="#16181b">4 สาย (Kelvin)</text>
+  <rect x="20" y="350" width="110" height="150" rx="14" fill="#fff" stroke="#c9c4b8" stroke-width="2"/>
+  <text x="75" y="404" text-anchor="middle" font-size="24" font-weight="700" fill="#16181b">มิเตอร์</text>
+  <text x="75" y="450" text-anchor="middle" font-size="22" font-weight="700" font-family="ui-monospace, monospace" fill="#1a7f52">10 mΩ</text>
+  <path d="M130 366 H500 V404 M500 446 V484 H130" fill="none" stroke="#1f6feb" stroke-width="4"/>
+  <rect x="220" y="352" width="150" height="28" rx="8" fill="#fbe7e8" stroke="#c4363f" stroke-width="2"/>
+  <text x="295" y="374" text-anchor="middle" font-size="24" fill="#c4363f">80 mΩ</text>
+  <rect x="220" y="470" width="150" height="28" rx="8" fill="#fbe7e8" stroke="#c4363f" stroke-width="2"/>
+  <text x="295" y="492" text-anchor="middle" font-size="24" fill="#c4363f">80 mΩ</text>
+  <path d="M130 396 H470 V412 H482 M130 454 H470 V438 H482" fill="none" stroke="#9a6408" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="300" y="434" text-anchor="middle" font-size="24" fill="#9a6408">สาย sense</text>
+  <rect x="482" y="404" width="36" height="42" rx="6" fill="#fff" stroke="#16181b" stroke-width="3"/>
+  <text x="532" y="420" font-size="24" font-weight="700" fill="#16181b">R12</text>
+  <text x="532" y="448" font-size="24" fill="#4b5158">10 mΩ</text>
+  <text x="20" y="540" font-size="24" fill="#4b5158">เส้นสีฟ้า = force (กระแส) · เส้นประ = sense (แรงดัน)</text>
+</svg>

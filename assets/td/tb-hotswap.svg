@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, 'Noto Sans Thai', sans-serif">
+  <title>ภาพวาดด้านหลังสวิตช์ตัวอย่าง: โมดูลแหล่งจ่ายไฟที่ออกแบบให้ถอดเสียบขณะมีไฟได้ (hot-swap) เทียบกับฝาเครื่องที่ต้องตัดไฟก่อนเปิด</title>
+  <rect width="640" height="360" fill="#f7f5f0"/>
+  <rect x="12" y="10" width="136" height="40" rx="20" fill="#16181b"/>
+  <text x="80" y="39" text-anchor="middle" font-size="24" fill="#fff">ภาพวาด</text>
+  <text x="400" y="40" text-anchor="middle" font-size="24" fill="#16181b">ด้านหลังเครื่อง (ตัวอย่าง)</text>
+  <rect x="30" y="70" width="580" height="130" rx="8" fill="#4a4f57"/>
+  <rect x="50" y="90" width="150" height="90" rx="6" fill="#8c939c" stroke="#16181b" stroke-width="2"/><circle cx="76" cy="135" r="8" fill="#3fbf6a"/>
+  <text x="140" y="144" text-anchor="middle" font-size="24" fill="#16181b">PSU 1</text>
+  <rect x="220" y="90" width="150" height="90" rx="6" fill="#1f2228"/>
+  <rect x="250" y="102" width="150" height="90" rx="6" fill="#8c939c" stroke="#16181b" stroke-width="2"/>
+  <path d="M410 147 h40 m-12 -10 l12 10 l-12 10" stroke="#1f6feb" stroke-width="4" fill="none"/>
+  <text x="325" y="156" text-anchor="middle" font-size="24" fill="#16181b">PSU 2</text>
+  <circle cx="500" cy="135" r="30" fill="#2b2f36" stroke="#9aa3ad" stroke-width="2"/><circle cx="570" cy="135" r="30" fill="#2b2f36" stroke="#9aa3ad" stroke-width="2"/>
+  <rect x="30" y="220" width="285" height="124" rx="14" fill="#e6f4ec"/>
+  <text x="172" y="262" text-anchor="middle" font-size="26" font-weight="700" fill="#1e6b3d">ถอดตอนมีไฟได้</text>
+  <text x="172" y="298" text-anchor="middle" font-size="24" fill="#1e6b3d">เฉพาะชิ้นที่คู่มือ</text>
+  <text x="172" y="328" text-anchor="middle" font-size="24" fill="#1e6b3d">ระบุว่า hot-swap</text>
+  <rect x="325" y="220" width="285" height="124" rx="14" fill="#fbe7e8"/>
+  <text x="467" y="262" text-anchor="middle" font-size="26" font-weight="700" fill="#a5281f">เปิดฝา ถอดบอร์ด</text>
+  <text x="467" y="298" text-anchor="middle" font-size="24" fill="#a5281f">ไม่ใช่ hot-swap</text>
+  <text x="467" y="328" text-anchor="middle" font-size="24" fill="#a5281f">ตัดไฟก่อนเสมอ</text>
+</svg>

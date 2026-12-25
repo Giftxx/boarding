@@ -1,0 +1,58 @@
+{
+ "interlock": {
+  "file": "interlock.jpg",
+  "title": "Electrical Interlock",
+  "author": "WireCrafters",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Electrical_Interlock.jpg"
+ },
+ "loopback": {
+  "file": "loopback.jpg",
+  "title": "Loopback Testers (54216337773)",
+  "author": "Tony Duell",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Loopback_Testers_(54216337773).jpg"
+ },
+ "flying-probe": {
+  "file": "flying-probe.jpg",
+  "title": "Electronica, Bangalore International Exhibition Centre (2025) 25",
+  "author": "Gpkp",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Electronica,_Bangalore_International_Exhibition_Centre_(2025)_25.jpg"
+ },
+ "hipot": {
+  "file": "hipot.jpg",
+  "title": "High voltage test set",
+  "author": "Wtshymanski",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:High_voltage_test_set.jpg"
+ },
+ "rework": {
+  "file": "rework.jpg",
+  "title": "Desoldering with hot air",
+  "author": "Aisart",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Desoldering_with_hot_air.jpg"
+ },
+ "serial-number": {
+  "file": "serial-number.jpg",
+  "title": "Intelwireless-datamatrix",
+  "author": "JonLS",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Intelwireless-datamatrix.jpg"
+ },
+ "ct": {
+  "file": "ct.jpg",
+  "title": "9 volt battery microCT 1272",
+  "author": "Adville",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:9_volt_battery_microCT_1272.jpg"
+ },
+ "spi": {
+  "file": "spi.jpg",
+  "title": "Solder paste inspection machine",
+  "author": "Nelatan",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Solder_paste_inspection_machine.jpg"
+ }
+}
